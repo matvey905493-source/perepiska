@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg width='45' height='45' viewBox='0 0 45 45' fill='none' xmlns='http://www.w3.org/2000/svg'>
+<rect width='45' height='45' rx='22.5' fill='black' style='mix-blend-mode:color-burn'/>
+<rect width='45' height='45' rx='22.5' fill='white' fill-opacity='0.6' style='mix-blend-mode:screen'/>
+<rect width='45' height='45' rx='22.5' fill='black' fill-opacity='0.22'/>
+<path d='M17.392 14.127C16.775 13.7684 16 14.2118 16 14.9235V31.0765C16 31.7882 16.775 32.2316 17.392 31.873L31.2908 23.7965C31.9031 23.4407 31.9031 22.5593 31.2908 22.2035L17.392 14.127Z' fill='#EFFEDD'/>
+</svg>

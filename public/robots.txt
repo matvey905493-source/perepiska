@@ -1,0 +1,7 @@
+User-agent: Googlebot
+Disallow: /nogooglebot/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://telegram-ios-ui-kit-community-bkzo0z.teleporthq.app/sitemap.xml
